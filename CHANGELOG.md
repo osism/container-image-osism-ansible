@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This file was started on April 08, 2025. Changes prior to this date are not included in the CHANGELOG.
 
+## [v0.20261202.1] - 2026-12-02
+
+### Added
+- Generate an OpenStack secure file from `os_password_<cloud>` secrets and point openstacksdk at it, so plays and the osism CLI authenticate from the same credentials (osism/container-image-osism-ansible#794)
+
+### Dependencies
+- python-designateclient 7.0.0 → 7.1.0 (osism/container-image-osism-ansible#792)
+- python-neutronclient 14.0.0 → 14.1.0 (osism/container-image-osism-ansible#793)
+
 ## [v0.20261111.0] - 2026-11-11
 
 ### Changed
