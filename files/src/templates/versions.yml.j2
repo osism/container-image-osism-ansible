@@ -61,6 +61,9 @@ postgres_tag: "{{ versions['postgres'] }}"
 {% if 'scaphandre' in versions -%}
 scaphandre_tag: "{{ versions['scaphandre'] }}"
 {% endif -%}
+{% if 'snmp_exporter' in versions -%}
+snmp_exporter_tag: "{{ versions['snmp_exporter'] }}"
+{% endif -%}
 {% if 'squid' in versions -%}
 squid_tag: "{{ versions['squid'] }}"
 {% endif -%}
