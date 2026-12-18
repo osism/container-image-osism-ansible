@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This file was started on April 08, 2025. Changes prior to this date are not included in the CHANGELOG.
 
+## [v0.20261218.0] - 2026-12-18
+
+### Added
+- Add snmp_exporter tag rendering to versions.yml (osism/container-image-osism-ansible#797)
+
 ## [v0.20261202.1] - 2026-12-02
 
 ### Added
